@@ -11,16 +11,16 @@
 
 </div>
 
-I'm a **founder-engineer** — I don't separate business from technology. I architect the system, write the code that ships it, and run the company it becomes, at the same time. Currently leading **Guebly**, a technology holding spanning fintech, accounting, entertainment, security and creative ventures — seven companies, built from scratch, brand and backend both.
+I'm a **founder-engineer** — I don't separate business from technology. I architect the system, write the code that ships it, and run the company it becomes, at the same time. Currently building **Guebly** — a technology company shipping 12 SaaS products across fintech, accounting, B2B sales, e-commerce, healthcare, fitness, and creative ventures. Brand and backend both, from scratch.
 
 ```javascript
 const gabriel = {
   role: "Founder & CEO @ Guebly",
-  builds: ["multi-tenant SaaS", "payment gateways", "AI-driven sales & chat products", "e-commerce platforms"],
+  builds: ["multi-tenant SaaS", "payment gateways", "AI-driven sales & CRM", "e-commerce platforms", "healthcare & fitness apps"],
   backend: ["NestJS", "Express", "FastAPI", "Next.js API routes", "PostgreSQL", "Supabase", "SQLite/libSQL", "Redis", "Prisma"],
   frontend: ["React", "Next.js", "Vite", "React Native", "Expo", "Tailwind CSS", "styled-components", "Framer Motion"],
-  ai: ["Google Gemini", "OpenAI", "self-hosted Ollama"],
-  integrations: ["WhatsApp (Baileys)", "Asaas", "Cloudflare API", "Telegram"],
+  ai: ["Claude (Anthropic)", "Google Gemini", "OpenAI", "self-hosted Ollama"],
+  integrations: ["WhatsApp (Baileys + Meta Cloud)", "Asaas", "Cloudflare API", "Telegram", "ElevenLabs"],
   systemsTools: ["TypeScript", "Python", "Go", "Rust"],
   infra: ["Docker", "Nginx", "Let's Encrypt", "self-hosted VPS fleet", "GitHub Actions"],
   loop: "idea → architecture → product → monetization → scale",
@@ -31,52 +31,78 @@ const gabriel = {
 
 ## 🏢 The Ecosystem
 
+**Infrastructure**
+
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src=".github/logos/guebly.png" width="44" height="44" style="border-radius:12px" alt="Guebly"/>
-      <h3>Guebly</h3>
-      <p>Technology, branding &amp; automation hub — the operation behind every company below.</p>
-    </td>
-    <td width="33%" valign="top">
       <img src=".github/logos/pay.png" width="44" height="44" style="border-radius:12px" alt="Guebly Pay"/>
       <h3>Guebly Pay</h3>
-      <p>Payment gateway for the whole ecosystem — PIX, boleto, card, and payouts with real security controls.</p>
+      <p>Payment gateway for the whole ecosystem — PIX, boleto, card, payouts, and subscriptions.</p>
     </td>
     <td width="33%" valign="top">
       <img src=".github/logos/contabil.png" width="44" height="44" style="border-radius:12px" alt="Guebly Contábil"/>
       <h3>Guebly Contábil</h3>
-      <p>Digital accounting for MEIs and small businesses, with fiscal and financial automation baked in.</p>
+      <p>Digital accounting for MEIs and small businesses — eSocial, NF-e, DRE, Open Finance, Guebly AI.</p>
+    </td>
+    <td width="33%" valign="top">
+      <img src=".github/logos/guebly.png" width="44" height="44" style="border-radius:12px" alt="Guebly Sign"/>
+      <h3>Guebly Sign</h3>
+      <p>ICP-Brasil certified e-signatures (PAdES-B-B, OCSP/CRL) — legally valid contracts and documents.</p>
+    </td>
+  </tr>
+</table>
+
+**SaaS Products**
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Converteza</h3>
+      <p>B2B prospecting &amp; WhatsApp CRM — lead mining, outreach cadences, pipeline, and shared inbox.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Karda</h3>
+      <p>Digital menu &amp; ordering SaaS for restaurants — 3D/AR product view, multi-tenant, mobile-first.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Passolab</h3>
+      <p>ABA/TEA clinic management — ABLLS-R/VB-MAPP protocols, patient progress, and billing.</p>
     </td>
   </tr>
   <tr>
+    <td width="33%" valign="top">
+      <h3>Direto</h3>
+      <p>AI fitness coach — personalized workouts, diet tracking with photo logging, and WhatsApp delivery.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Vendly</h3>
+      <p>E-commerce SaaS for small sellers — custom storefronts, catalog, orders, and Guebly Pay checkout.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Trendly</h3>
+      <p>Automated short-video factory — Kwai, TikTok, Instagram Reels, PT-BR native, AI voice and script.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Averbe</h3>
+      <p>Document &amp; workflow platform for law firms — multi-tenant, role-based, client portal.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Guebly Connect</h3>
+      <p>WhatsApp number management and official API bridge for the entire ecosystem.</p>
+    </td>
     <td width="33%" valign="top">
       <img src=".github/logos/studio.png" width="44" height="44" style="border-radius:12px" alt="Guebly Studio"/>
       <h3>Guebly Studio</h3>
       <p>Branding, technology and automation studio — websites, systems, APIs and bots, concept to code.</p>
     </td>
-    <td width="33%" valign="top">
-      <img src=".github/logos/sentrion.png" width="44" height="44" style="border-radius:12px" alt="Sentrion"/>
-      <h3>Sentrion</h3>
-      <p>Security solutions powered by computer vision and AI — smart-camera monitoring and integrated alarms.</p>
-    </td>
-    <td width="33%" valign="top">
-      <img src=".github/logos/lirya.png" width="44" height="44" style="border-radius:12px" alt="Lirya"/>
-      <h3>Lirya</h3>
-      <p>Education, entertainment and streaming ecosystem — Lirya Studios, Lirya+ and Lirya Academy.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <img src=".github/logos/games.png" width="44" height="44" style="border-radius:12px" alt="Guebly Games"/>
-      <h3>Guebly Games</h3>
-      <p>Digital games studio blending technology and narrative into immersive experiences.</p>
-    </td>
   </tr>
 </table>
 
 <div align="center">
-  → <a href="https://www.guebly.com.br/produtos"><b>guebly.com.br/produtos</b></a> — every SaaS these companies ship
+  → <a href="https://www.guebly.com.br/produtos"><b>guebly.com.br/produtos</b></a> — every product Guebly ships
 </div>
 
 ---
@@ -117,6 +143,7 @@ const gabriel = {
 
 **AI & Integrations**
 
+![Claude](https://img.shields.io/badge/-Claude_(Anthropic)-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/-Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/-WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
