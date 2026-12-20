@@ -59,7 +59,7 @@
       <sub>creative tools</sub>
     </td>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/gc.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/gc.png" width="52px" /><br/>
       <strong>Connect</strong><br/>
       <sub>messaging</sub>
     </td>
@@ -80,39 +80,39 @@
       <sub>security</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.png" width="52px" /><br/>
       <strong>Converteza</strong><br/>
       <sub>crm · AI</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ka.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ka.png" width="52px" /><br/>
       <strong>Karda</strong><br/>
       <sub>e-commerce</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pl.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pl.png" width="52px" /><br/>
       <strong>Passolab</strong><br/>
       <sub>healthtech</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/dr.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/dr.png" width="52px" /><br/>
       <strong>Direto</strong><br/>
       <sub>delivery</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/vd.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/vd.png" width="52px" /><br/>
       <strong>Vendly</strong><br/>
       <sub>sales</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/tr.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/tr.png" width="52px" /><br/>
       <strong>Trendly</strong><br/>
       <sub>social media</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/av.svg" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/av.png" width="52px" /><br/>
       <strong>Averbe</strong><br/>
       <sub>legaltech</sub>
     </td>
@@ -121,7 +121,11 @@
       <strong>Lirya</strong><br/>
       <sub>entertainment</sub>
     </td>
-    <td align="center" width="120"></td>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ng.png" width="52px" /><br/>
+      <strong>NoGiro</strong><br/>
+      <sub>pdv · retail</sub>
+    </td>
   </tr>
 </table>
 
