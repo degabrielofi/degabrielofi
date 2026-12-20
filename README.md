@@ -1,18 +1,28 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/guebly.png" width="72" alt="Guebly" />
+<h1>Gabriel Pereira</h1>
 
-# Gabriel Pereira
+<h3>Founder & CEO @ <a href="https://guebly.com.br">Guebly</a> · Brazil</h3>
 
-**Founder & CEO @ [Guebly](https://guebly.com.br)**
+<p>
+  Building a full ecosystem of SaaS products — fintech, healthtech,<br/>
+  e-commerce, legal, creative tools, and more.<br/>
+  Real products. Real users. Real revenue.
+</p>
 
-Full-stack engineer building 17+ SaaS products across fintech, healthtech,<br>
-e-commerce, legaltech, B2B automation, and creative tools.<br>
-Real products. Real users. Real revenue.
+<p>
+  <img src="https://img.shields.io/badge/17%2B_SaaS-live-7c3aed?style=flat-square&labelColor=0d0d0d" alt="17+ SaaS live" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/8_industries-covered-6d28d9?style=flat-square&labelColor=0d0d0d" alt="8 industries" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/0_%E2%86%92_prod-72h-a855f7?style=flat-square&labelColor=0d0d0d" alt="72h blank to prod" />
+</p>
 
-[![Email](https://img.shields.io/badge/gabriel@guebly.com.br-333?style=flat&logo=gmail&logoColor=white)](mailto:gabriel@guebly.com.br)
-[![Website](https://img.shields.io/badge/guebly.com.br-7c3aed?style=flat&logo=globe&logoColor=white)](https://guebly.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/degabrielofi)
+<p>
+  <a href="https://guebly.com.br">guebly.com.br</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:gabriel@guebly.com.br">gabriel@guebly.com.br</a>
+</p>
 
 </div>
 
@@ -20,124 +30,164 @@ Real products. Real users. Real revenue.
 
 ## The Ecosystem
 
-> 17 products · 8 industries · one team
+<div align="center">
 
-### Core Infrastructure
+<sub><b>INFRASTRUCTURE</b> — the platform backbone every product runs on</sub>
+
+<br/><br/>
 
 <table>
   <tr>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pay.png" width="52" alt="Pay" /><br/>
+    <td align="center" width="130">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pay.png" width="52px" /><br/>
       <strong>Guebly Pay</strong><br/>
-      <sub>Fintech</sub>
+      <sub>fintech</sub>
     </td>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/contabil.png" width="52" alt="Contábil" /><br/>
+    <td align="center" width="130">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/contabil.png" width="52px" /><br/>
       <strong>Contábil</strong><br/>
-      <sub>Accounting</sub>
+      <sub>accounting</sub>
     </td>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/guebly.png" width="52" alt="Sign" /><br/>
+    <td align="center" width="130">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/guebly.png" width="52px" /><br/>
       <strong>Sign</strong><br/>
-      <sub>Legaltech</sub>
+      <sub>legaltech</sub>
     </td>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/studio.png" width="52" alt="Studio" /><br/>
+    <td align="center" width="130">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/studio.png" width="52px" /><br/>
       <strong>Studio</strong><br/>
-      <sub>Creative Tools</sub>
+      <sub>creative tools</sub>
     </td>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sentrion.png" width="52" alt="Sentrion" /><br/>
-      <strong>Sentrion</strong><br/>
-      <sub>Security</sub>
+    <td align="center" width="130">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/gc.svg" width="52px" /><br/>
+      <strong>Connect</strong><br/>
+      <sub>messaging</sub>
     </td>
   </tr>
 </table>
 
-### SaaS Products
+<br/>
+
+<sub><b>SAAS</b> — products with real users and revenue</sub>
+
+<br/><br/>
 
 <table>
   <tr>
-    <td align="center" width="140">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/lirya.png" width="52" alt="Lirya" /><br/>
-      <strong>Lirya</strong><br/>
-      <sub>Entertainment</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sentrion.png" width="52px" /><br/>
+      <strong>Sentrion</strong><br/>
+      <sub>security</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Converteza</strong><br/>
-      <sub>CRM · AI Automation</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.svg" width="52px" /><br/>
+      <strong>Converteza</strong><br/>
+      <sub>crm · AI</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Karda</strong><br/>
-      <sub>E-commerce</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ka.svg" width="52px" /><br/>
+      <strong>Karda</strong><br/>
+      <sub>e-commerce</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Passolab</strong><br/>
-      <sub>Healthtech</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pl.svg" width="52px" /><br/>
+      <strong>Passolab</strong><br/>
+      <sub>healthtech</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Direto</strong><br/>
-      <sub>Delivery</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/dr.svg" width="52px" /><br/>
+      <strong>Direto</strong><br/>
+      <sub>delivery</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="140">
-      <br/><strong>Vendly</strong><br/>
-      <sub>Sales</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/vd.svg" width="52px" /><br/>
+      <strong>Vendly</strong><br/>
+      <sub>sales</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Trendly</strong><br/>
-      <sub>Social Media</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/tr.svg" width="52px" /><br/>
+      <strong>Trendly</strong><br/>
+      <sub>social media</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Averbe</strong><br/>
-      <sub>Legaltech</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/av.svg" width="52px" /><br/>
+      <strong>Averbe</strong><br/>
+      <sub>legaltech</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Connect</strong><br/>
-      <sub>WhatsApp Automation</sub>
+    <td align="center" width="120">
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/lirya.png" width="52px" /><br/>
+      <strong>Lirya</strong><br/>
+      <sub>entertainment</sub>
     </td>
-    <td align="center" width="140">
-      <br/><strong>Nexus</strong><br/>
-      <sub>Internal Platform</sub>
-    </td>
+    <td align="center" width="120"></td>
   </tr>
 </table>
+
+</div>
+
+---
+
+## How I Work
+
+```typescript
+// gabriel.ts — updated daily
+
+const gabriel = {
+  role:        "Founder & CEO @ Guebly",
+  loop:        ["idea", "architecture", "product", "monetization", "scale"],
+  ships:       "17+ SaaS products across 8 industries",
+
+  backend:     ["NestJS", "FastAPI", "PostgreSQL", "Redis", "Prisma"],
+  frontend:    ["Next.js", "React Native", "Expo", "Tailwind CSS"],
+  ai:          ["Claude", "Gemini", "Ollama (self-hosted)"],
+  infra:       ["Docker", "Nginx", "VPS fleet", "GitHub Actions"],
+
+  speed:       "blank repo → production in 72h",
+  philosophy:  "no demo scripts. products people pay for.",
+};
+
+export default gabriel;
+```
 
 ---
 
 ## Stack
 
-**Backend**
+**Backend & Data**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-e0234e?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00add8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 **Frontend & Mobile**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61dafb?style=flat-square&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055ff?style=flat-square&logo=framer&logoColor=white)
 
-**AI**
+**AI & Automation**
 
-![Claude](https://img.shields.io/badge/Claude_API-7c3aed?style=flat&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama_(self--hosted)-333?style=flat&logo=llvm&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-a855f7?style=flat-square&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285f4?style=flat-square&logo=google&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
+![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25d366?style=flat-square&logo=whatsapp&logoColor=white)
 
-**Infrastructure**
+**Infrastructure & DevOps**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)
 
 ---
 
@@ -146,14 +196,23 @@ Real products. Real users. Real revenue.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/degabrielofi/degabrielofi/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/degabrielofi/degabrielofi/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 <br/>
 
-<img height="165" src="https://readme.stats.guebly.com.br/api?username=degabrielofi&theme=guebly&show_icons=true&count_private=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="165" src="https://readme.stats.guebly.com.br/api/top-langs?username=degabrielofi&theme=guebly&layout=compact&langs_count=6&hide_border=true" alt="Top Languages" />
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=degabrielofi&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=0d0d0d&title_color=a855f7&icon_color=a855f7&text_color=f0f0f0" alt="GitHub Stats" />
+  &nbsp;
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=degabrielofi&theme=tokyonight&layout=compact&langs_count=6&hide_border=true&bg_color=0d0d0d&title_color=a855f7&text_color=f0f0f0" alt="Top Languages" />
+</div>
 
 ---
 
-<sub>Building in Brazil · <a href="https://guebly.com.br">guebly.com.br</a> · Open to partnerships and hard problems.</sub>
+<div align="center">
+  <h3>Let's build something real.</h3>
+  <p>Open to ventures, partnerships, and hard problems.</p>
+  <a href="https://guebly.com.br"><strong>guebly.com.br</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:gabriel@guebly.com.br">gabriel@guebly.com.br</a>
+</div>
