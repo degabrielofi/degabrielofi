@@ -39,28 +39,28 @@
 <table>
   <tr>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pay.png" width="52px" /><br/>
-      <strong>Guebly Pay</strong><br/>
+      <a href="https://pay.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pay.png" width="52px" /></a><br/>
+      <a href="https://pay.guebly.com.br"><strong>Guebly Pay</strong></a><br/>
       <sub>fintech</sub>
     </td>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/contabil.png" width="52px" /><br/>
-      <strong>Contábil</strong><br/>
+      <a href="https://contabil.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/contabil.png" width="52px" /></a><br/>
+      <a href="https://contabil.guebly.com.br"><strong>Contábil</strong></a><br/>
       <sub>accounting</sub>
     </td>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sign.png" width="52px" /><br/>
-      <strong>Sign</strong><br/>
+      <a href="https://sign.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sign.png" width="52px" /></a><br/>
+      <a href="https://sign.guebly.com.br"><strong>Sign</strong></a><br/>
       <sub>legaltech</sub>
     </td>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/studio.png" width="52px" /><br/>
-      <strong>Studio</strong><br/>
+      <a href="https://studio.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/studio.png" width="52px" /></a><br/>
+      <a href="https://studio.guebly.com.br"><strong>Studio</strong></a><br/>
       <sub>creative tools</sub>
     </td>
     <td align="center" width="130">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/gc.png" width="52px" /><br/>
-      <strong>Connect</strong><br/>
+      <a href="https://connect.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/gc.png" width="52px" /></a><br/>
+      <a href="https://connect.guebly.com.br"><strong>Connect</strong></a><br/>
       <sub>messaging</sub>
     </td>
   </tr>
@@ -75,50 +75,50 @@
 <table>
   <tr>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sentrion.png" width="52px" /><br/>
-      <strong>Sentrion</strong><br/>
+      <a href="https://sentrion.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/sentrion.png" width="52px" /></a><br/>
+      <a href="https://sentrion.com.br"><strong>Sentrion</strong></a><br/>
       <sub>security</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.png" width="52px" /><br/>
-      <strong>Converteza</strong><br/>
+      <a href="https://converteza.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.png" width="52px" /></a><br/>
+      <a href="https://converteza.guebly.com.br"><strong>Converteza</strong></a><br/>
       <sub>crm · AI</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ka.png" width="52px" /><br/>
-      <strong>Karda</strong><br/>
+      <a href="https://karda.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/ka.png" width="52px" /></a><br/>
+      <a href="https://karda.guebly.com.br"><strong>Karda</strong></a><br/>
       <sub>e-commerce</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pl.png" width="52px" /><br/>
-      <strong>Passolab</strong><br/>
+      <a href="https://passolab.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/pl.png" width="52px" /></a><br/>
+      <a href="https://passolab.guebly.com.br"><strong>Passolab</strong></a><br/>
       <sub>healthtech</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/dr.png" width="52px" /><br/>
-      <strong>Direto</strong><br/>
+      <a href="https://direto.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/dr.png" width="52px" /></a><br/>
+      <a href="https://direto.guebly.com.br"><strong>Direto</strong></a><br/>
       <sub>delivery</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/vd.png" width="52px" /><br/>
-      <strong>Vendly</strong><br/>
+      <a href="https://vendly.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/vd.png" width="52px" /></a><br/>
+      <a href="https://vendly.guebly.com.br"><strong>Vendly</strong></a><br/>
       <sub>sales</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/tr.png" width="52px" /><br/>
-      <strong>Trendly</strong><br/>
+      <a href="https://trendly.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/tr.png" width="52px" /></a><br/>
+      <a href="https://trendly.guebly.com.br"><strong>Trendly</strong></a><br/>
       <sub>social media</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/av.png" width="52px" /><br/>
-      <strong>Averbe</strong><br/>
+      <a href="https://averbe.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/av.png" width="52px" /></a><br/>
+      <a href="https://averbe.guebly.com.br"><strong>Averbe</strong></a><br/>
       <sub>legaltech</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/lirya.png" width="52px" /><br/>
-      <strong>Lirya</strong><br/>
+      <a href="https://lirya.guebly.com.br"><img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/lirya.png" width="52px" /></a><br/>
+      <a href="https://lirya.guebly.com.br"><strong>Lirya</strong></a><br/>
       <sub>entertainment</sub>
     </td>
   </tr>

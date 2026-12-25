@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" role="img" aria-label="PassoLab">
+<rect width="210" height="210" rx="28" fill="#FFFFFF"/>
+<g transform="translate(8,20)">
+  <defs>
+    <linearGradient id="pgrad" x1="45" y1="20" x2="170" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <path d="M51 111V73C51 42 75 23 109 23h9c36 0 61 22 61 53 0 32-25 54-61 54H94"
+        fill="none" stroke="url(#pgrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 70h47l-17 20H75l17-20Z" fill="#00B8B0"/>
+  <path d="M76 96h47l-17 20H59l17-20Z" fill="#2563EB"/>
+  <path d="M60 122h47l-17 20H43l17-20Z" fill="#1D4ED8"/>
+  <path d="M44 148h47l-17 20H27l17-20Z" fill="#0D1B3D"/>
+</g>
+</svg>

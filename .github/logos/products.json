@@ -1,0 +1,93 @@
+﻿[
+  {
+    "id": "pay",
+    "name": "Guebly Pay",
+    "category": "financeiro",
+    "desc": "Gateway de pagamentos do grupo: PIX, boleto e cartão com taxas transparentes.",
+    "tags": ["pix", "boleto", "cartão", "payouts"],
+    "url": "https://pay.guebly.com.br",
+    "status": "live",
+    "logo": "/assets/images/products/pay.png"
+  },
+  {
+    "id": "connect",
+    "name": "Guebly Connect",
+    "category": "comunicacao",
+    "desc": "Infraestrutura de WhatsApp e Telegram: envio em massa, agendamento, contatos, templates e webhooks.",
+    "tags": ["whatsapp", "telegram", "webhooks", "templates"],
+    "url": "https://connect.guebly.com.br",
+    "status": "live",
+    "logo": "/assets/images/products/connect.png"
+  },
+  {
+    "id": "sign",
+    "name": "Guebly Sign",
+    "category": "operacao",
+    "desc": "Assinatura eletrônica com validade jurídica, trilha de auditoria e gestão de signatários.",
+    "tags": ["validade jurídica", "audit trail", "signatários"],
+    "url": "https://sign.guebly.com.br/planos",
+    "status": "live",
+    "logo": "/assets/images/products/sign.png"
+  },
+  {
+    "id": "vendly",
+    "name": "Vendly",
+    "category": "vertical",
+    "desc": "Loja virtual multi-tenant com vendedora IA no chat, checkout Pix/cartão e ERP de estoque.",
+    "tags": ["loja virtual", "vendedora ia", "checkout", "erp"],
+    "url": "https://vendly.guebly.com.br/cadastro",
+    "status": "live",
+    "logo": "/assets/images/products/vendly.svg"
+  },
+  {
+    "id": "karda",
+    "name": "Karda",
+    "category": "vertical",
+    "desc": "Gestão e operação para restaurantes, lanchonetes, hamburguerias e pizzarias.",
+    "tags": ["restaurantes", "pdv", "cozinha"],
+    "url": "https://karda.guebly.com.br/registro",
+    "status": "live",
+    "logo": "/assets/images/products/karda.png"
+  },
+  {
+    "id": "passolab",
+    "name": "Passolab",
+    "category": "vertical",
+    "desc": "Gestão clínica: agendamentos, prontuários, trilhas clínicas, WhatsApp, relatórios com IA e portal da família.",
+    "tags": ["clínicas", "prontuário", "ia"],
+    "url": "https://passolab.guebly.com.br",
+    "status": "live",
+    "logo": "/assets/images/products/passolab.svg"
+  },
+  {
+    "id": "direto",
+    "name": "Direto",
+    "category": "vertical",
+    "desc": "Assistente fitness com IA: treino personalizado, nutrição e suplementação.",
+    "tags": ["fitness", "ia", "nutrição"],
+    "url": "https://direto.guebly.com.br",
+    "status": "live",
+    "logo": "/assets/images/products/direto.png"
+  },
+  {
+    "id": "trendly",
+    "name": "Trendly",
+    "category": "conteudo",
+    "desc": "Renderização inteligente de vídeo — zoom, flash e destaque automático para cortes de redes sociais.",
+    "tags": ["vídeo", "cortes", "ia"],
+    "url": "https://trendly.guebly.com.br/dashboard?signup=1",
+    "status": "live",
+    "logo": "/assets/images/products/trendly.png"
+  },
+  {
+    "id": "converteza",
+    "name": "Converteza",
+    "category": "comercial",
+    "desc": "CRM e prospecção B2B: mapeie empresas por segmento, prospecte pelo WhatsApp oficial e acompanhe onde o funil quebra.",
+    "tags": ["crm", "prospecção", "whatsapp", "b2b"],
+    "url": "https://converteza.guebly.com.br/produto/cadastro",
+    "status": "live",
+    "logo": "/assets/images/products/converteza.png"
+  }
+]
+
