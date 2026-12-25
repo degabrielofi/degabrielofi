@@ -80,7 +80,7 @@
       <sub>security</sub>
     </td>
     <td align="center" width="120">
-      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.png" width="52px" /><br/>
+      <img src="https://raw.githubusercontent.com/degabrielofi/degabrielofi/main/.github/logos/cz.svg" width="52px" /><br/>
       <strong>Converteza</strong><br/>
       <sub>crm · AI</sub>
     </td>
