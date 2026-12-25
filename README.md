@@ -214,7 +214,7 @@ export default gabriel;
 <br/>
 
 <div align="center">
-  <img src="https://readme.stats.guebly.com.br/api/streak?username=degabrielofi&theme=guebly&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com/?user=degabrielofi&theme=black-ice&hide_border=true&background=0D1117&ring=6E40C9&fire=6E40C9&currStreakLabel=6E40C9" alt="Streak" />
 </div>
 
 ---
